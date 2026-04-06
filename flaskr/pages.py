@@ -25,7 +25,7 @@ def make_endpoints(app, backend):
         """Returns the home page."""
         return render_template("main.html",
                                page_name="Wiki Index",
-                               page_content="Welcome to the Wiki!")
+                               page_content="<span class='welcome-text'>Welcome to the Wiki!</span>")
 
     @app.route("/about")
     def about():
